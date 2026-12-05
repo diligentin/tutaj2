@@ -1,0 +1,293 @@
+{
+  "slug": "yiam",
+  "title": "yang ilwoo and me",
+  "header_img": "https://diligentin.github.io/main/tagi/yiam.png",
+  "series_icon": "https://diligentin.github.io/main/guzik-gora/yiam.png",
+  "cover": "https://diligentin.github.io/main/covers/yiam.png",
+  "desc": "Jang Baekhee odlicza dni do momentu, kiedy wreszcie ucieknie z Gicheon, zanim jego ojciec wyjdzie z więzienia. Pewnego dnia, niedługo przed ukończeniem szkoły, spotyka Yang Ilwoo, który właśnie przeniósł się z Seulu.<br><br>'Czy podobni ludzie naprawdę się rozpoznają? Coś w nim nie dawało mi spokoju. Nie mogłem po prostu patrzeć z boku.'",
+  "seasons": {
+  "Część 1. Jang Baekhee": { "from": "1", "to": "18" },
+  "Część 2. Yang Ilwoo": { "from": "19", "to": "∞" }
+  },
+"padlet": "https://padlet.com/vvvvvvvvvvvvvvvvvvv/yang-ilwoo-and-me-7r525d9si7ca6l7c",
+  "disqus_base": "yiam",
+  "extra_button": {
+    "image": "https://diligentin.github.io/main/extra/guzik/yiam.png",
+    "link": "https://diligentin.github.io/tutaj/readerx.html?comic=extra&chapter=yiam"
+  },
+  "chapters": {
+    "1": [
+      "https://diligentin.github.io/yiam/01/1.jpg",
+      "https://diligentin.github.io/yiam/01/2.jpg",
+      "https://diligentin.github.io/yiam/01/3.jpg",
+      "https://diligentin.github.io/yiam/01/4.jpg",
+      "https://diligentin.github.io/yiam/01/5.jpg",
+      "https://diligentin.github.io/yiam/01/6.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "2": [
+      "https://diligentin.github.io/yiam/02/0.jpg",
+      "https://diligentin.github.io/yiam/02/1.jpg",
+      "https://diligentin.github.io/yiam/02/2.jpg",
+      "https://diligentin.github.io/yiam/02/3.jpg",
+      "https://diligentin.github.io/yiam/02/4.jpg",
+      "https://diligentin.github.io/yiam/02/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "3": [
+      "https://diligentin.github.io/yiam/03/0.jpg",
+      "https://diligentin.github.io/yiam/03/1.jpg",
+      "https://diligentin.github.io/yiam/03/2.jpg",
+      "https://diligentin.github.io/yiam/03/3.jpg",
+      "https://diligentin.github.io/yiam/03/4.jpg",
+      "https://diligentin.github.io/yiam/03/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "4": [
+      "https://diligentin.github.io/yiam/04/0.jpg",
+      "https://diligentin.github.io/yiam/04/1.jpg",
+      "https://diligentin.github.io/yiam/04/2.jpg",
+      "https://diligentin.github.io/yiam/04/3.jpg",
+      "https://diligentin.github.io/yiam/04/4.jpg",
+      "https://diligentin.github.io/yiam/04/5.jpg",
+      "https://diligentin.github.io/yiam/04/6.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "5": [
+      "https://diligentin.github.io/yiam/05/0.jpg",
+      "https://diligentin.github.io/yiam/05/1.jpg",
+      "https://diligentin.github.io/yiam/05/2.jpg",
+      "https://diligentin.github.io/yiam/05/3.jpg",
+      "https://diligentin.github.io/yiam/05/4.jpg",
+      "https://diligentin.github.io/yiam/05/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "6": [
+      "https://diligentin.github.io/yiam/06/0.jpg",
+      "https://diligentin.github.io/yiam/06/1.jpg",
+      "https://diligentin.github.io/yiam/06/2.jpg",
+      "https://diligentin.github.io/yiam/06/3.jpg",
+      "https://diligentin.github.io/yiam/06/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "7": [
+      "https://diligentin.github.io/yiam/07/0.jpg",
+      "https://diligentin.github.io/yiam/07/1.jpg",
+      "https://diligentin.github.io/yiam/07/2.jpg",
+      "https://diligentin.github.io/yiam/07/3.jpg",
+      "https://diligentin.github.io/yiam/07/4.jpg",
+      "https://diligentin.github.io/yiam/07/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "8": [
+      "https://diligentin.github.io/yiam/08/0.jpg",
+      "https://diligentin.github.io/yiam/08/1.jpg",
+      "https://diligentin.github.io/yiam/08/2.jpg",
+      "https://diligentin.github.io/yiam/08/3.jpg",
+      "https://diligentin.github.io/yiam/08/4.jpg",
+      "https://diligentin.github.io/yiam/08/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "9": [
+      "https://diligentin.github.io/yiam/09/0.jpg",
+      "https://diligentin.github.io/yiam/09/1.jpg",
+      "https://diligentin.github.io/yiam/09/2.jpg",
+      "https://diligentin.github.io/yiam/09/3.jpg",
+      "https://diligentin.github.io/yiam/09/4.jpg",
+      "https://diligentin.github.io/yiam/09/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "10": [
+      "https://diligentin.github.io/yiam/10/1.jpg",
+      "https://diligentin.github.io/yiam/10/2.jpg",
+      "https://diligentin.github.io/yiam/10/3.jpg",
+      "https://diligentin.github.io/yiam/10/4.jpg",
+      "https://diligentin.github.io/yiam/10/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "11": [
+      "https://diligentin.github.io/yiam/11/0.jpg",
+      "https://diligentin.github.io/yiam/11/1.jpg",
+      "https://diligentin.github.io/yiam/11/2.jpg",
+      "https://diligentin.github.io/yiam/11/3.jpg",
+      "https://diligentin.github.io/yiam/11/4.jpg",
+      "https://diligentin.github.io/yiam/11/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "12": [
+      "https://diligentin.github.io/yiam/12/0.jpg",
+      "https://diligentin.github.io/yiam/12/1.jpg",
+      "https://diligentin.github.io/yiam/12/2.jpg",
+      "https://diligentin.github.io/yiam/12/3.jpg",
+      "https://diligentin.github.io/yiam/12/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "13": [
+      "https://diligentin.github.io/yiam/13/1.jpg",
+      "https://diligentin.github.io/yiam/13/2.jpg",
+      "https://diligentin.github.io/yiam/13/3.jpg",
+      "https://diligentin.github.io/yiam/13/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "14": [
+      "https://diligentin.github.io/yiam/14/1.jpg",
+      "https://diligentin.github.io/yiam/14/2.jpg",
+      "https://diligentin.github.io/yiam/14/3.jpg",
+      "https://diligentin.github.io/yiam/14/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "15": [
+      "https://diligentin.github.io/yiam/15/1.jpg",
+      "https://diligentin.github.io/yiam/15/2.jpg",
+      "https://diligentin.github.io/yiam/15/3.jpg",
+      "https://diligentin.github.io/yiam/15/4.jpg",
+      "https://diligentin.github.io/yiam/15/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "16": [
+      "https://diligentin.github.io/yiam/16/1.jpg",
+      "https://diligentin.github.io/yiam/16/2.jpg",
+      "https://diligentin.github.io/yiam/16/3.jpg",
+      "https://diligentin.github.io/yiam/16/4.jpg",
+      "https://diligentin.github.io/yiam/16/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+   ],
+    "17": [
+      "https://diligentin.github.io/yiam/17/1.jpg",
+      "https://diligentin.github.io/yiam/17/2.jpg",
+      "https://diligentin.github.io/yiam/17/3.jpg",
+      "https://diligentin.github.io/yiam/17/4.jpg",
+      "https://diligentin.github.io/yiam/17/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "18": [
+      "https://diligentin.github.io/yiam/18/1.jpg",
+      "https://diligentin.github.io/yiam/18/2.jpg",
+      "https://diligentin.github.io/yiam/18/3.jpg",
+      "https://diligentin.github.io/yiam/18/4.jpg",
+      "https://diligentin.github.io/yiam/18/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "19": [
+      "https://diligentin.github.io/yiam/19/1.jpg",
+      "https://diligentin.github.io/yiam/19/2.jpg",
+      "https://diligentin.github.io/yiam/19/3.jpg",
+      "https://diligentin.github.io/yiam/19/4.jpg",
+      "https://diligentin.github.io/yiam/19/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "20": [
+      "https://diligentin.github.io/yiam/20/1.jpg",
+      "https://diligentin.github.io/yiam/20/2.jpg",
+      "https://diligentin.github.io/yiam/20/3.jpg",
+      "https://diligentin.github.io/yiam/20/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+      ],
+    "21": [
+      "https://diligentin.github.io/yiam/21/1.jpg",
+      "https://diligentin.github.io/yiam/21/2.jpg",
+      "https://diligentin.github.io/yiam/21/3.jpg",
+      "https://diligentin.github.io/yiam/21/4.jpg",
+      "https://diligentin.github.io/yiam/21/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "22": [
+      "https://diligentin.github.io/yiam/22/1.jpg",
+      "https://diligentin.github.io/yiam/22/2.jpg",
+      "https://diligentin.github.io/yiam/22/3.jpg",
+      "https://diligentin.github.io/yiam/22/4.jpg",
+      "https://diligentin.github.io/yiam/22/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+      ],
+    "23": [
+      "https://diligentin.github.io/yiam/23/1.jpg",
+      "https://diligentin.github.io/yiam/23/2.jpg",
+      "https://diligentin.github.io/yiam/23/3.jpg",
+      "https://diligentin.github.io/yiam/23/4.jpg",
+      "https://diligentin.github.io/yiam/23/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "24": [
+      "https://diligentin.github.io/yiam/24/1.jpg",
+      "https://diligentin.github.io/yiam/24/2.jpg",
+      "https://diligentin.github.io/yiam/24/3.jpg",
+      "https://diligentin.github.io/yiam/24/4.jpg",
+      "https://diligentin.github.io/yiam/24/5.jpg",
+      "https://diligentin.github.io/yiam/24/6.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "25": [
+      "https://diligentin.github.io/yiam/25/1.jpg",
+      "https://diligentin.github.io/yiam/25/2.jpg",
+      "https://diligentin.github.io/yiam/25/3.jpg",
+      "https://diligentin.github.io/yiam/25/4.jpg",
+      "https://diligentin.github.io/yiam/25/5.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "26": [
+      "https://diligentin.github.io/yiam/26/1.jpg",
+      "https://diligentin.github.io/yiam/26/2.jpg",
+      "https://diligentin.github.io/yiam/26/3.jpg",
+      "https://diligentin.github.io/yiam/26/4.jpg",
+      "https://diligentin.github.io/yiam/26/5.jpg",
+      "https://diligentin.github.io/yiam/26/6.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "27": [
+      "https://diligentin.github.io/yiam/27/1.jpg",
+      "https://diligentin.github.io/yiam/27/2.jpg",
+      "https://diligentin.github.io/yiam/27/3.jpg",
+      "https://diligentin.github.io/yiam/27/4.jpg",
+      "https://diligentin.github.io/yiam/27/5.jpg",
+      "https://diligentin.github.io/yiam/27/6.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "28": [
+      "https://diligentin.github.io/yiam/28/1.jpg",
+      "https://diligentin.github.io/yiam/28/2.jpg",
+      "https://diligentin.github.io/yiam/28/3.jpg",
+      "https://diligentin.github.io/yiam/28/4.jpg",
+      "https://diligentin.github.io/yiam/28/5.jpg",
+      "https://diligentin.github.io/yiam/28/6.jpg",
+      "https://diligentin.github.io/yiam/28/7.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "29": [
+      "https://diligentin.github.io/yiam/29/1.jpg",
+      "https://diligentin.github.io/yiam/29/2.jpg",
+      "https://diligentin.github.io/yiam/29/3.jpg",
+      "https://diligentin.github.io/yiam/29/4.jpg",
+      "https://diligentin.github.io/yiam/29/5.jpg",
+      "https://diligentin.github.io/yiam/29/6.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ],
+    "30": [
+      "https://diligentin.github.io/yiam/30/1.jpg",
+      "https://diligentin.github.io/yiam/30/2.jpg",
+      "https://diligentin.github.io/yiam/30/3.jpg",
+      "https://diligentin.github.io/yiam/30/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "31": [
+      "https://diligentin.github.io/yiam/31/1.jpg",
+      "https://diligentin.github.io/yiam/31/2.jpg",
+      "https://diligentin.github.io/yiam/31/3.jpg",
+      "https://diligentin.github.io/yiam/31/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+     ],
+    "32": [
+      "https://diligentin.github.io/yiam/32/1.jpg",
+      "https://diligentin.github.io/yiam/32/2.jpg",
+      "https://diligentin.github.io/yiam/32/3.jpg",
+      "https://diligentin.github.io/yiam/32/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+       ],
+    "33": [
+      "https://diligentin.github.io/yiam/33/1.jpg",
+      "https://diligentin.github.io/yiam/33/2.jpg",
+      "https://diligentin.github.io/yiam/33/3.jpg",
+      "https://diligentin.github.io/yiam/33/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+    ]
+  }
+}

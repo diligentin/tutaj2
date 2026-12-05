@@ -1,0 +1,47 @@
+{
+  "slug": "bv",
+  "title": "benevolent violence",
+  "header_img": "https://diligentin.github.io/main/tagi/bv.png",
+  "series_icon": "https://diligentin.github.io/main/guzik-gora/bv.png",
+  "cover": "https://diligentin.github.io/main/covers/bv.png",
+  "desc": "Chociaż Seon-ui ma łagodną, niewinną twarz, drzemią w nim pokłady przemocy. Na co dzień udaje mu się stłumić swoją agresję, a przynajmniej... dopóki Juhyeok, sunbae z uczelni, nie pokazuje mu nagrania z brutalnego ataku, którego Seon-ui dopuścił się w przeszłości. Seon-ui spodziewa się szantażu, jednak Juhyeokowi chodzi o coś zupełnie innego-<br><br>'Mógłbyś... mnie uderzyć?'<br><br> Początkowo niechętny Seon-ui stopniowo angażuje się w mroczną, pokręconą relację, w której ból i przyjemność stają się nierozłączne.",
+  "padlet": "https://padlet.com/vvvvvvvvvvvvvvvvvvvvvv/benevolent_violence",
+  "disqus_base": "bv",
+  "chapters": {
+    "1": [
+      "https://diligentin.github.io/bv/01/1.jpg",
+      "https://diligentin.github.io/bv/01/2.jpg",
+      "https://diligentin.github.io/bv/01/3.jpg",
+      "https://diligentin.github.io/bv/01/4.jpg",
+      "https://diligentin.github.io/bv/bv-coins.jpg"
+    ],
+     "2": [
+      "https://diligentin.github.io/bv/02/1.jpg",
+      "https://diligentin.github.io/bv/02/2.jpg",
+      "https://diligentin.github.io/bv/02/3.jpg",
+      "https://diligentin.github.io/bv/02/4.jpg",
+      "https://diligentin.github.io/bv/bv-coins.jpg"
+     ],
+     "3": [
+      "https://diligentin.github.io/bv/03/1.jpg",
+      "https://diligentin.github.io/bv/03/2.jpg",
+      "https://diligentin.github.io/bv/03/3.jpg",
+      "https://diligentin.github.io/bv/03/4.jpg",
+      "https://diligentin.github.io/bv/bv-coins.jpg"
+    ],
+     "4": [
+      "https://diligentin.github.io/bv/04/1.jpg",
+      "https://diligentin.github.io/bv/04/2.jpg",
+      "https://diligentin.github.io/bv/04/3.jpg",
+      "https://diligentin.github.io/bv/04/4.jpg",
+      "https://diligentin.github.io/bv/bv-coins.jpg"
+    ],
+     "5": [
+      "https://diligentin.github.io/bv/05/1.jpg",
+      "https://diligentin.github.io/bv/05/2.jpg",
+      "https://diligentin.github.io/bv/05/3.jpg",
+      "https://diligentin.github.io/bv/05/4.jpg",
+      "https://diligentin.github.io/bv/bv-coins.jpg"
+   ]
+  }
+}
