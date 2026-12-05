@@ -7,7 +7,8 @@
   "desc": "Jang Baekhee odlicza dni do momentu, kiedy wreszcie ucieknie z Gicheon, zanim jego ojciec wyjdzie z więzienia. Pewnego dnia, niedługo przed ukończeniem szkoły, spotyka Yang Ilwoo, który właśnie przeniósł się z Seulu.<br><br>'Czy podobni ludzie naprawdę się rozpoznają? Coś w nim nie dawało mi spokoju. Nie mogłem po prostu patrzeć z boku.'",
   "seasons": {
   "Część 1. Jang Baekhee": { "from": "1", "to": "18" },
-  "Część 2. Yang Ilwoo": { "from": "19", "to": "∞" }
+  "Część 2. Yang Ilwoo": { "from": "19", "to": "39" },
+  "Część 3. Yang Ilwoo i Jang Baekhee": { "from": "40", "to": "∞" }
   },
 "padlet": "https://padlet.com/vvvvvvvvvvvvvvvvvvv/yang-ilwoo-and-me-7r525d9si7ca6l7c",
   "disqus_base": "yiam",
@@ -341,6 +342,21 @@
       "https://diligentin.github.io/yiam-en/40kb/2.jpg",
       "https://diligentin.github.io/yiam-en/40kb/3.jpg",
       "https://diligentin.github.io/yiam-en/40kb/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+        ],
+    "40": [
+      "https://diligentin.github.io/yiam-en/40kb/1.jpg",
+      "https://diligentin.github.io/yiam-en/40kb/2.jpg",
+      "https://diligentin.github.io/yiam-en/40kb/3.jpg",
+      "https://diligentin.github.io/yiam-en/40kb/4.jpg",
+      "https://diligentin.github.io/yiam/yiam-coins.jpg"
+        ],
+    "41": [
+      "https://diligentin.github.io/yiam-en/41kb/1.jpg",
+      "https://diligentin.github.io/yiam-en/41kb/2.jpg",
+      "https://diligentin.github.io/yiam-en/41kb/3.jpg",
+      "https://diligentin.github.io/yiam-en/41kb/4.jpg",
+      "https://diligentin.github.io/yiam-en/41kb/5.jpg",
       "https://diligentin.github.io/yiam/yiam-coins.jpg"
      ]
   }
