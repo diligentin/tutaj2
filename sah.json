@@ -5,6 +5,10 @@
   "series_icon": "https://diligentin.github.io/main/guzik-gora/sah.png",
   "cover": "https://diligentin.github.io/main/covers/sah.png",
   "desc": "Choć technologia kosmiczna jest niezwykle rozwinięta, statek Sahana lecący na Księżyc ulega katastrofie, a on sam spędza rok, dryfując w przestrzeni. Kiedy w końcu zostaje odnaleziony i wraca na Ziemię, okazuje się, że tutaj minęło już jedenaście lat. Próbując poradzić sobie z traumą i odnaleźć się w świecie, który dawno poszedł naprzód bez niego, Sahan niespodziewanie znajduje oparcie w Heegeonie, chłopcu z sąsiedztwa, który teraz jest dorosły i nigdy o nim nie zapomniał...",
+  "seasons": {
+  "1. sezon": { "from": "1", "to": "23" },
+  "2. sezon": { "from": "24", "to": "∞" }
+},
   "padlet": "https://padlet.com/vvvvvvvvvvvvvvvvvvv/sahan-fyxbs54jbh7nqvk4",
   "disqus_base": "sah",
   "extra_button": {
@@ -180,6 +184,12 @@
       "https://diligentin.github.io/sah/22/3.jpg",
       "https://diligentin.github.io/sah/22/4.jpg",
       "https://diligentin.github.io/sah/sah-coins.jpg"
+        ],
+    "23": [
+      "https://diligentin.github.io/sah/23raws/1.jpg",
+      "https://diligentin.github.io/sah/23raws/2.jpg",
+      "https://diligentin.github.io/sah/23raws/3.jpg",
+      "https://diligentin.github.io/sah/23raws/4.jpg"
       ]
   }
 }
