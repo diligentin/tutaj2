@@ -7,6 +7,9 @@
   "cover": "https://diligentin.github.io/main/covers/wf.png",
   "desc": "Rensley Mallosen, nieślubny książę Kornii, zostaje odesłany w lodowate krainy Oldenlandt przebrany za księżniczkę, by poślubić budzącego grozę wielkiego księcia Zvendarda. Planując ucieczkę jeszcze przed ceremonią zaślubin, milczy i ukrywa swoją twarz. Jednak gdy wielki książę odkrywa podstęp, by uchronić Rensleya przed grożącym mu niebezpieczeństwem, składa nieoczekiwaną propozycję - udawane małżeństwo. Z czasem Rensley poznaje prawdziwie łagodną naturę władcy Oldenlandt i coraz trudniej mu ukrywać narastające uczucia. Czy ich udawany związek może przerodzić się w coś prawdziwego, zanim mroczne siły spróbują rozdzielić ich na zawsze?",
   "seasons": {
+  "1. sezon": { "from": "1", "to": "43" },
+  "2. sezon": { "from": "44", "to": "∞" }
+},
   "Rozdziały": { "from": "0", "to": "∞" }
 },
   "padlet": "https://padlet.com/vvvvvvvvvvvvvvvvvvvvvv/winterfield",
@@ -311,6 +314,35 @@
       "https://diligentin.github.io/wf/39din/4.jpg",
       "https://diligentin.github.io/wf/39din/5.jpg",
       "https://diligentin.github.io/wf/39din/6.jpg"
+],
+     "40": [
+      "https://diligentin.github.io/wf/40din/1.jpg",
+      "https://diligentin.github.io/wf/40din/2.jpg",
+      "https://diligentin.github.io/wf/40din/3.jpg",
+      "https://diligentin.github.io/wf/40din/4.jpg",
+      "https://diligentin.github.io/wf/40din/5.jpg"
+],
+     "41": [
+      "https://diligentin.github.io/wf/41din/1.jpg",
+      "https://diligentin.github.io/wf/41din/2.jpg",
+      "https://diligentin.github.io/wf/41din/3.jpg",
+      "https://diligentin.github.io/wf/41din/4.jpg",
+      "https://diligentin.github.io/wf/41din/5.jpg"
+],
+     "42": [
+      "https://diligentin.github.io/wf/42din/1.jpg",
+      "https://diligentin.github.io/wf/42din/2.jpg",
+      "https://diligentin.github.io/wf/42din/3.jpg",
+      "https://diligentin.github.io/wf/42din/4.jpg",
+      "https://diligentin.github.io/wf/42din/5.jpg"
+],
+     "43": [
+      "https://diligentin.github.io/wf/43din/1.jpg",
+      "https://diligentin.github.io/wf/43din/2.jpg",
+      "https://diligentin.github.io/wf/43din/3.jpg",
+      "https://diligentin.github.io/wf/43din/4.jpg",
+      "https://diligentin.github.io/wf/43din/5.jpg",
+      "https://diligentin.github.io/wf/43din/6.jpg"
  ]
   }
 }
